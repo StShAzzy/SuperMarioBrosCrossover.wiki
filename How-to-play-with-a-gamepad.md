@@ -1,0 +1,1 @@
+Download [JoyToKey](https://www.majorgeeks.com/files/details/joytokey.html) and setup your controller buttons as keyboard keys
